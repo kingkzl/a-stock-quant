@@ -1,0 +1,31 @@
+# 数据处理
+pandas>=1.5.0
+numpy>=1.23.0
+
+# A股数据接口
+akshare>=1.10.0
+tushare>=1.2.89
+
+# 技术指标
+ta-lib>=0.4.24
+
+# 回测框架
+backtrader>=1.9.76
+zipline-reloaded>=2.2.0
+
+# 可视化
+matplotlib>=3.6.0
+plotly>=5.10.0
+
+# 数据库
+sqlalchemy>=1.4.0
+pymongo>=4.3.0
+
+# 工具
+python-dotenv>=0.21.0
+loguru>=0.6.0
+schedule>=1.1.0
+
+# 测试
+pytest>=7.2.0
+pytest-cov>=4.0.0

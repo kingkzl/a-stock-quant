@@ -1,0 +1,31 @@
+# A股量化交易系统配置
+
+# 数据源配置
+data:
+  source: "akshare"  # akshare, tushare
+  tushare_token: ""  # Tushare API Token（如使用）
+
+# 回测配置
+backtest:
+  initial_capital: 100000  # 初始资金
+  commission_rate: 0.0003  # 手续费率
+  slippage: 0.001          # 滑点
+
+# 策略配置
+strategy:
+  macd:
+    fast: 12
+    slow: 26
+    signal: 9
+
+# 交易时间
+trading_hours:
+  morning_start: "09:30"
+  morning_end: "11:30"
+  afternoon_start: "13:00"
+  afternoon_end: "15:00"
+
+# 日志配置
+logging:
+  level: INFO
+  file: "logs/quant.log"
